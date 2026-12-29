@@ -258,13 +258,21 @@ Alongside analytics and full-stack software work, I bring practical familiarity 
 <!--                     GITHUB STATISTICS                             -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics & Activity
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ABDULSAMADPK&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ABDULSAMADPK&theme=tokyonight" alt="GitHub Profile Summary"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=ABDULSAMADPK&show_icons=true&bg_color=0f172a&title_color=06b6d4&icon_color=8b5cf6&text_color=e2e8f0&border_color=1e293b&border_radius=12&rank_icon=github" alt="GitHub Stats"/>
 &nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABDULSAMADPK&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ABDULSAMADPK&layout=compact&bg_color=0f172a&title_color=06b6d4&text_color=e2e8f0&border_color=1e293b&border_radius=12" alt="Top Languages"/>
 
 </div>
 
@@ -272,7 +280,7 @@ Alongside analytics and full-stack software work, I bring practical familiarity 
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ABDULSAMADPK&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ABDULSAMADPK&background=0f172a&border=1e293b&stroke=1e293b&ring=06b6d4&fire=8b5cf6&currStreakLabel=06b6d4&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8&border_radius=12)](https://git.io/streak-stats)
 
 </div>
 
@@ -280,7 +288,7 @@ Alongside analytics and full-stack software work, I bring practical familiarity 
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ABDULSAMADPK&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ABDULSAMADPK&bg_color=0f172a&color=06b6d4&line=8b5cf6&point=38bdf8&area=true&area_color=06b6d4&hide_border=true&radius=12" alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -288,7 +296,11 @@ Alongside analytics and full-stack software work, I bring practical familiarity 
 
 <div align="center">
 
-![Snake animation](https://github.com/ABDULSAMADPK/ABDULSAMADPK/blob/output/github-contribution-grid-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABDULSAMADPK/ABDULSAMADPK/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABDULSAMADPK/ABDULSAMADPK/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/ABDULSAMADPK/ABDULSAMADPK/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
