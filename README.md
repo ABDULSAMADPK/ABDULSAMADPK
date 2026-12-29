@@ -207,6 +207,7 @@ Alongside analytics and full-stack software work, I bring practical familiarity 
 
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
+[![Figma Design](https://img.shields.io/badge/Figma_Design-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/design/zOdEMpI1BHtnxtxyWZFaEY/Learnfidence?node-id=0-1&p=f&t=xP6iz9vTtZKzZ85n-0)
 [![Portfolio Details](https://img.shields.io/badge/Details-06B6D4?style=flat&logo=netlify&logoColor=white)](https://abdulsamadpk-portfolio.netlify.app/#projects)
 
 </td>
